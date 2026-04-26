@@ -16,13 +16,6 @@ public class TaskService {
         return task.toSummary();
     }
 
-    public TaskSummary addTask(String title, Priority priority){
-        Task task = new Task(title, priority);
-        TaskList.add(task);
-
-        return task.toSummary();
-    }
-
     public StringBuilder getAllTasks(){
         StringBuilder result = new StringBuilder();
         for (Task i : TaskList)
